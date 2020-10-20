@@ -1,4 +1,6 @@
-### Formula
+### What is it?
+The features guesses when the seller next is expected to drop the price on the item, based on their previous activity on the listing. Note this is an *estimate*, and works best on bigger sellers who typically drop in more expected ways.
+### How it is Calculated
 The next expected drop feature estimates the hours until the next drop via the below formula:
 
 ![f1]

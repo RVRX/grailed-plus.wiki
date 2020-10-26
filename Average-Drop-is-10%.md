@@ -1,3 +1,4 @@
+***Aside:** this only shows up when there has been more than one price drop*.
 # Average Drop is 10%, Why is This Bad?
 TL;DR: It's not inherently bad, but its a warning sign that the seller might have dishonest prices.
 

@@ -1,5 +1,5 @@
 # Average Drop is 10%, Why is This Bad?
-TL;DR: not inherently bad, but its a warning sign that the seller might have dishonest prices.
+TL;DR: It's not inherently bad, but its a warning sign that the seller might have dishonest prices.
 
 When a seller on Grailed wants to "bump" (bring it to the top of the new section) their post they will drop it by 10%
 In order for a listing on Grailed to be "bumped" to the top of the new section, it must be dropped by at least 10%.
